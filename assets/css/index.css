@@ -179,6 +179,7 @@ div.friend-container.lain > a > img {
 
 div.social-links > a {
     text-align: left;
+    white-space: nowrap;
 }
 
 .graveyard-item {
